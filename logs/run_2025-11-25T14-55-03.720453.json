@@ -1,0 +1,28 @@
+{
+  "task": "Analyze ROAS drop",
+  "time": "2025-11-25T14:55:03.720453",
+  "plans": [
+    {
+      "id": 1,
+      "task": "load_and_summarize_data"
+    },
+    {
+      "id": 2,
+      "task": "detect_roas_trends"
+    },
+    {
+      "id": 3,
+      "task": "generate_hypotheses"
+    },
+    {
+      "id": 4,
+      "task": "validate_hypotheses"
+    },
+    {
+      "id": 5,
+      "task": "generate_creatives_for_low_ctr"
+    }
+  ],
+  "insights_file": "reports\\insights.json",
+  "creatives_file": "reports\\creatives.json"
+}

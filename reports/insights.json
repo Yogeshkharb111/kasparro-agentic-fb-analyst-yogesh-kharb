@@ -1,0 +1,58 @@
+[
+  {
+    "hypothesis": "ROAS change is correlated with CTR changes (creative performance).",
+    "reasoning": "CTR is a leading indicator for conversion flow; fewer clicks reduce purchases and revenue.",
+    "signal": "ctr_vs_roas_correlation",
+    "evidence": {
+      "ctr_roas_corr": 0.17106114100323058
+    },
+    "confidence": 0.65
+  },
+  {
+    "hypothesis": "Audience mix or platform shifts (Facebook/Instagram/country) caused ROAS changes.",
+    "reasoning": "Different platforms/countries have varied CPAs and conversion behavior.",
+    "signal": "audience_platform_drift",
+    "evidence": {
+      "platform_stats": {
+        "Facebook": {
+          "roas": 9.976145833333334,
+          "ctr": 0.013914432989690721
+        },
+        "Instagram": {
+          "roas": 9.54766990291262,
+          "ctr": 0.013154368932038835
+        }
+      }
+    },
+    "confidence": 0.4
+  },
+  {
+    "hypothesis": "Large spend spikes or zero-spend days caused unstable ROAS.",
+    "reasoning": "Spend volatility can shift auction dynamics, affecting performance.",
+    "signal": "spend_volatility",
+    "evidence": {
+      "spend_cv": 0.582165429794866
+    },
+    "confidence": 0.6
+  },
+  {
+    "hypothesis": "Creative fatigue: repeated creative messages lead to audience fatigue and lower CTR.",
+    "reasoning": "Repeated messages reduce novelty and click interest.",
+    "signal": "creative_repetition",
+    "evidence": {
+      "top_messages": {
+        "3\u2011pack deal ends tonight \u2014 upgrade your men drawer with trunks.": 5,
+        "All\u2011day comfort, zero pinch \u2014 try our men inner vests!": 4,
+        "Wire\u2011free ease, cloud\u2011soft cups \u2014 men inner vests that fits right.": 4,
+        "Cooling mesh panels for workouts \u2014 men boxers you\u2019ll actually love.": 4,
+        "No ride\u2011up guarantee \u2014 best\u2011selling women wire\u2011free bras back in stock.": 4,
+        "3\u2011pack deal ends tonight \u2014 upgrade your women drawer with bras.": 4,
+        "No ride\u2011up guarantee \u2014 best\u2011selling women boyshorts back in stock.": 3,
+        "Cooling mesh panels for workouts \u2014 men athletic briefs you\u2019ll actually love.": 3,
+        "Wire\u2011free ease, cloud\u2011soft cups \u2014 women panties that fits right.": 3,
+        "Hot & comfy: men trunks now 20% off \u2014 feel the difference.": 3
+      }
+    },
+    "confidence": 0.35
+  }
+]
