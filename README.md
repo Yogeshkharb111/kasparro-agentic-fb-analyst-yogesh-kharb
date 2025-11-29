@@ -165,3 +165,23 @@ Author
 ------
 Yogesh Kharb (project workspace)
 
+---
+
+## Submission & Contact
+
+Short submission summary (full checklist in `SUBMISSION.md`):
+
+- **Contact (email):** yogeshkharb111@gmail.com
+- **Repository:** https://github.com/Yogeshkharb111/kasparro-agentic-fb-analyst-yogesh-kharb
+- **Latest commit (example):** c24658a (latest); v1.0 tag at d85e13d
+- **Release tag:** v1.0
+- **Command to reproduce:**
+
+```powershell
+py -3.11 run.py "Analyze ROAS drop"
+```
+
+- **Config used (sample):** `sample_mode: true`, `seed: 42`, `sample_rows: 200`
+
+If you want to include different commit/tag or run configuration when submitting, update `SUBMISSION.md` or contact via the email above.
+
